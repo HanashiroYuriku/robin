@@ -139,5 +139,9 @@ go vet ./...
 
 * **Hanashiro Yuriku | Dionisius Geovanni Caesario**
 * Gemini
+* **Claude Code** - *AI Pair Programmer*
+  Checked this README against the code and brought it into the shared format.
+* **Yuriku & Agents** - *Personal AI team, powered by Claude*
+  Tokiha (Application Maintainer): checks this README against the shared format, and its entry in the shared project list.
 
 **Disclaimer:** *The name Robin is inspired by the character of the same name from the Penacony region in Honkai: Star Rail. This project is open-source, purely for personal/educational purposes, and is not affiliated with, endorsed, or sponsored by HoYoverse/Cognosphere.*
